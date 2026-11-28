@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/)
 with [Conventional Commits](https://www.conventionalcommits.org/).
 
+## [2.2.1] - 2026-11-28
+
+### Fixed
+
+- Line numbers and scrollbar slider were nearly invisible on three dark variants (about 1.4:1 against the editor background); they now reach at least 3:1
+  - Forró Íntimo, Forró Nordeste Vivo, Forró Pé de Serra
+
+### Changed
+
+- README and Marketplace page now cover the Zed and xfce4-terminal ports
+- The packaged extension now holds only the themes, icon, README, changelog and licence; scripts, tests and site sources are no longer shipped
+
 ## [2.2.0] - 2026-09-04
 
 ### Added
