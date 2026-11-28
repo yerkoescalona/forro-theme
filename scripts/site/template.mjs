@@ -181,8 +181,8 @@ ${variantVarsLight}
     <div class="container">
       <p>
         MIT License &middot;
-        <a href="https://github.com/yerko-escalona/forro-theme">GitHub</a> &middot;
-        <a href="https://github.com/yerko-escalona/forro-theme/issues">Issues</a>
+        <a href="https://github.com/yerkoescalona/forro-theme">GitHub</a> &middot;
+        <a href="https://github.com/yerkoescalona/forro-theme/issues">Issues</a>
       </p>
     </div>
   </footer>
